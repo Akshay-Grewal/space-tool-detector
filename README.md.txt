@@ -7,7 +7,7 @@ Built using YOLOv8 and deployed with Gradio.
 
 ## 🔍 Try It Live
 
-👉 [🧪 Live Demo – Space Tool Detector]https://434063984bf365d368.gradio.live  
+👉 [🧪 Live Demo – Space Tool Detector](https://434063984bf365d368.gradio.live)  
 ⚠️ *Note: This link is temporary and will expire in 7 days.*
 
 ---
@@ -21,13 +21,13 @@ This app demonstrates how **AI can support astronauts** using computer vision in
 
 ## 🧠 Model Details
 
-| Property         | Value                                         |
-|------------------|-----------------------------------------------|
-| Model Architecture | YOLOv8s (Ultralytics)                     |
-| Classes Detected   | FireExtinguisher, ToolBox, OxygenTank     |
-| Training Epochs    | 5                                         |
-| Inference Device   | CPU                                        |
-| Dataset            | Falcon synthetic dataset (BuildWithIndia) |
+| Property           | Value                                         |
+|--------------------|-----------------------------------------------|
+| Model Architecture | YOLOv8s (Ultralytics)                         |
+| Classes Detected   | FireExtinguisher, ToolBox, OxygenTank         |
+| Training Epochs    | 5                                             |
+| Inference Device   | CPU                                           |
+| Dataset            | Falcon synthetic dataset (BuildWithIndia)     |
 
 ---
 
@@ -46,7 +46,13 @@ This app demonstrates how **AI can support astronauts** using computer vision in
 ---
 
 ## 📁 Project Structure
-
+bash
+📦space-tool-detector/
+ ┣ 📄 model.pt
+ ┣ 📄 gradio_yolov8_app.py
+ ┣ 📄 requirements.txt
+ ┣ 📄 sample_output.jpg
+ ┗ 📄 README.md
 
 ## 🔮 Future Enhancements
 
@@ -65,20 +71,48 @@ This app demonstrates how **AI can support astronauts** using computer vision in
 - Handling real-world object detection inference on CPU
 - Packaging and preparing apps for hackathon submission
 
+
+---
+
 ## 🛠️ How to Run Locally
 
-1. Clone the repository  
-   `git clone https://github.com/your-username/space-tool-detector`
+### 📦 Prerequisites
 
-2. Navigate into the project folder  
-   `cd HackByte_Gradio_App`
+- Python 3.10+
+- pip installed
+- (Optional but recommended) Virtual environment or Conda
 
-3. Install dependencies  
-   `pip install -r requirements.txt`
+---
 
-4. Run the app  
-   `python app.py`
+### 🚀 Steps
 
-5. Open the local link in browser (usually http://127.0.0.1:7860)
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Akshay-Grewal/space-tool-detector.git
+   cd space-tool-detector
 
-> ⚠️ Make sure `model.pt` is in the same folder as `app.py`
+2. **(Optional) Create and activate virtual environment**
+
+bash
+python -m venv venv
+venv\Scripts\activate  # On Windows
+
+Or with Conda:
+
+conda create -n space-detector python=3.10 -y
+conda activate space-detector
+
+3. **Install dependencies**
+
+bash
+pip install -r requirements.txt
+
+4. **Run the app**
+
+bash
+python gradio_yolov8_app.py
+
+5. **Open the app**
+Go to http://127.0.0.1:7860 in your browser.
+
+⚠️ Ensure model.pt is in the same folder as gradio_yolov8_app.py.
